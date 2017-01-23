@@ -9,4 +9,6 @@
 
 === 
 
-# _Add in more things about your vision_
+# Assembly of knowledge
+
+* Add in all the things you can think of to make this happen!
